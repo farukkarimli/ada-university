@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
+#include "task4_algo.h"
 
 #define N 1000
 #define ON 1
@@ -122,21 +123,21 @@ int main()
 
 #if BUBBLE_SORT
 	begin = clock();
-//	bubble_sort(arr, N);
+	bubble_sort(arr, N);
 	end = clock();
 	time_spent = (double)(end - begin) / CLOCKS_PER_SEC;
 	printf("For BUBBLE_SORT it took %.4lf sec\n", time_spent);
 
 #elif SELECTION_SORT
 	begin = clock();
-//	selection_sort(arr, N);
+	selection_sort(arr, N);
 	end = clock();
 	time_spent = (double)(end - begin) / CLOCKS_PER_SEC;
 	printf("For SELECTION_SORT it took %.4lf sec\n", time_spent);
 
 #elif INSERTION_SORT
 	begin = clock();
-//	insertion_sort(arr, N);
+	insertion_sort(arr, N);
 	end = clock();
 	time_spent = (double)(end - begin) / CLOCKS_PER_SEC;
 	printf("For INSERTION_SORT it took %.4lf sec\n", time_spent);
@@ -149,3 +150,10 @@ int main()
 
 	return 0;
 }
+
+/*
+ * HOW TO RUN:
+ *   gcc -Wall task4.c task4_algo.c -o task4
+ *   ./task4
+ * To test another sort, set only that one to ON in the #defines.
+ */

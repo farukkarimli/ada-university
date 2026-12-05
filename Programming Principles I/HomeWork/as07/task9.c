@@ -36,3 +36,10 @@ int main(int argc, char *argv[]) {
     }
     return 0;
 }
+
+/*
+ * HOW TO RUN:
+ *   gcc -Wall task9.c -o task9
+ *   ./task9 2 4 3 4
+ * Type the numbers after the program name, separated by spaces.
+ */
